@@ -1,0 +1,15 @@
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\bin\Debug\net8.0\consoleTask1.exe
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\bin\Debug\net8.0\consoleTask1.deps.json
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\bin\Debug\net8.0\consoleTask1.runtimeconfig.json
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\bin\Debug\net8.0\consoleTask1.dll
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\bin\Debug\net8.0\consoleTask1.pdb
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\obj\Debug\net8.0\consoleTask1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\obj\Debug\net8.0\consoleTask1.AssemblyInfoInputs.cache
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\obj\Debug\net8.0\consoleTask1.AssemblyInfo.cs
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\obj\Debug\net8.0\consoleTask1.csproj.CoreCompileInputs.cache
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\obj\Debug\net8.0\consoleTask1.sourcelink.json
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\obj\Debug\net8.0\consoleTask1.dll
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\obj\Debug\net8.0\refint\consoleTask1.dll
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\obj\Debug\net8.0\consoleTask1.pdb
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\obj\Debug\net8.0\consoleTask1.genruntimeconfig.cache
+C:\Users\MARETU\Desktop\HPK\MIA\LW7-8\consoleTask1\consoleTask1\obj\Debug\net8.0\ref\consoleTask1.dll
